@@ -1,0 +1,1 @@
+"""PaperPilot research intelligence package."""
